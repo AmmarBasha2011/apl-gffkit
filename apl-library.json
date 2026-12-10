@@ -3,7 +3,7 @@
  "package": "gffkit",
  "version": "1.0.0",
  "title": "مكتبة gffkit للغة APL",
- "description": "مكتبة gffkit للغة APL. كلمات عربية للغة APL تلف حزمة gffkit.",
+ "description": "تحليل تعليقات GFF الجينومية بأسماء عربية: إضافة مناطق UTR بعد الإكسونات.",
  "entry": "gffkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
